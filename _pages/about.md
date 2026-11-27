@@ -138,13 +138,8 @@ redirect_from:
 <h2>Career</h2>
 <div class="career-timeline">
   <div class="career-item">
-    <div class="career-period">Sep 2023 – present</div>
+    <div class="career-period">Apr 2019 – present</div>
     <div class="career-role">Assistant Professor</div>
-    <div class="career-inst">University Mohammed VI Polytechnic (UM6P), Ben Guerir, Morocco</div>
-  </div>
-  <div class="career-item past">
-    <div class="career-period">Apr 2019 – Sep 2023</div>
-    <div class="career-role">Research &amp; Education Fellow</div>
     <div class="career-inst">University Mohammed VI Polytechnic (UM6P), Ben Guerir, Morocco</div>
   </div>
   <div class="career-item past">
@@ -240,13 +235,8 @@ redirect_from:
 <h2>Parcours</h2>
 <div class="career-timeline">
   <div class="career-item">
-    <div class="career-period">Sep 2023 – présent</div>
+    <div class="career-period">Avr 2019 – présent</div>
     <div class="career-role">Professeur Assistant</div>
-    <div class="career-inst">Université Mohammed VI Polytechnique (UM6P), Ben Guerir, Maroc</div>
-  </div>
-  <div class="career-item past">
-    <div class="career-period">Avr 2019 – Sep 2023</div>
-    <div class="career-role">Chargé de Recherche &amp; d'Enseignement</div>
     <div class="career-inst">Université Mohammed VI Polytechnique (UM6P), Ben Guerir, Maroc</div>
   </div>
   <div class="career-item past">
